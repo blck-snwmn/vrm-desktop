@@ -1,20 +1,13 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": [
-    "local>blck-snwmn/renovate-config"
-  ],
+  "extends": ["local>blck-snwmn/renovate-config"],
   "packageRules": [
     {
-      "matchPackageNames": [
-        "/^@pixiv/three-vrm/"
-      ],
+      "matchPackageNames": ["/^@pixiv/three-vrm/"],
       "groupName": "three-vrm"
     },
     {
-      "matchPackageNames": [
-        "/^@tauri-apps//",
-        "/^tauri/"
-      ],
+      "matchPackageNames": ["/^@tauri-apps//", "/^tauri/"],
       "groupName": "tauri"
     }
   ]
