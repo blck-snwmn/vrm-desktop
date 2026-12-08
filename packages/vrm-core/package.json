@@ -6,8 +6,8 @@
   "main": "./src/index.ts",
   "types": "./src/index.ts",
   "dependencies": {
-    "@pixiv/three-vrm": "3.5.5",
-    "@pixiv/three-vrm-animation": "3.5.5",
+    "@pixiv/three-vrm": "3.6.1",
+    "@pixiv/three-vrm-animation": "3.6.1",
     "three": "0.186.1"
   },
   "devDependencies": {
